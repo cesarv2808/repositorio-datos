@@ -1,4 +1,4 @@
-# Repositorio de Datasets para Ciencia de Datos
+# Repositorio 
 
 Este repositorio funciona como un almacén centralizado de conjuntos de datos públicos utilizados en proyectos de análisis de datos, aprendizaje automático y reproducibilidad de notebooks.
 
