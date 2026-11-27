@@ -1,5 +1,5 @@
 # Proposito de Repositorio
-Este repositorio tiene el fín de almacenar bases de datos crudos paras ser usadas en proyectos de machine learning, data science, visualización o para el proyecto que deses usar estos datos.
+Este repositorio tiene el fin de almacenar bases de datos crudas para ser utilizadas en proyectos de machine learning, data science, visualización o cualquier iniciativa en la que necesites emplear estos datos.
 
 ## Catálogo de Conjuntos de Datos
 
