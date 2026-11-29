@@ -6,7 +6,7 @@ Este repositorio tiene el fin de almacenar bases de datos crudas para ser utiliz
 | Dataset | Carpeta | Dominio / Tema | Formato | Fuente Original |
 | :--- | :--- | :--- | :--- | :--- |
 | **BankSim** (Detección de fraude) | [`/BankSim`](./BankSim) | Finanzas / Fraude | `.zip` / `.csv` | [Kaggle (ealaxi)](https://www.kaggle.com/datasets/ealaxi/banksim1?utm_source=chatgpt.com&select=bs140513_032310.csv) |
-| *(Próximo dataset)* | [`/freMTPL2freq`](./freMTPL2freq) | Seguros / Frecuencia | `.csv` / `.rda` | [GitHub](https://github.com/dutangc/CASdatasets/tree/master/data)|
+| **freMTPL2freq** (Modelado de frecuencia de siniestros) | [`/freMTPL2freq`](./freMTPL2freq) | Seguros / Frecuencia | `.csv` / `.rda` | [GitHub](https://github.com/dutangc/CASdatasets/tree/master/data)|
 
 ## Cómo usar estos datos en Python
 
